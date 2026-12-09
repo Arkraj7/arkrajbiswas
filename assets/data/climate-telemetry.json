@@ -362,14 +362,14 @@
     },
     {
       "enso_oni": -0.8,
-      "gistemp": 0.39,
-      "preind": 0.65,
+      "gistemp": 0.4,
+      "preind": 0.66,
       "year": 2000
     },
     {
       "enso_oni": -0.2,
-      "gistemp": 0.53,
-      "preind": 0.79,
+      "gistemp": 0.54,
+      "preind": 0.8,
       "year": 2001
     },
     {
@@ -386,8 +386,8 @@
     },
     {
       "enso_oni": 0.5,
-      "gistemp": 0.53,
-      "preind": 0.79,
+      "gistemp": 0.54,
+      "preind": 0.8,
       "year": 2004
     },
     {
@@ -404,14 +404,14 @@
     },
     {
       "enso_oni": -0.6,
-      "gistemp": 0.66,
-      "preind": 0.92,
+      "gistemp": 0.67,
+      "preind": 0.93,
       "year": 2007
     },
     {
       "enso_oni": -0.7,
-      "gistemp": 0.54,
-      "preind": 0.8,
+      "gistemp": 0.55,
+      "preind": 0.81,
       "year": 2008
     },
     {
@@ -422,8 +422,8 @@
     },
     {
       "enso_oni": -0.5,
-      "gistemp": 0.72,
-      "preind": 0.98,
+      "gistemp": 0.73,
+      "preind": 0.99,
       "year": 2010
     },
     {
@@ -440,8 +440,8 @@
     },
     {
       "enso_oni": -0.3,
-      "gistemp": 0.67,
-      "preind": 0.93,
+      "gistemp": 0.68,
+      "preind": 0.94,
       "year": 2013
     },
     {
@@ -464,8 +464,8 @@
     },
     {
       "enso_oni": -0.3,
-      "gistemp": 0.91,
-      "preind": 1.17,
+      "gistemp": 0.92,
+      "preind": 1.18,
       "year": 2017
     },
     {
@@ -633,7 +633,7 @@
       "NOAA OISST v2.1 Daily Ni\u00f1o 3.4 Index"
     ],
     "title": "Global Surface Temperature & ENSO Telemetry",
-    "updated_utc": "2026-11-13T14:32:20Z"
+    "updated_utc": "2026-12-09T20:53:20Z"
   },
   "telemetry_2026": {
     "annual_projection_c": 1.57,
