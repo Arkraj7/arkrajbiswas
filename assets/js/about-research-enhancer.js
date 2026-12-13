@@ -140,6 +140,18 @@
       fieldNote: 'Field reflection: Inspired by visiting culturally themed garden corners during fieldwork and watching how families and older residents interact with trees they recognize from folklore versus native woodland stands.',
       methods: ['Cultural Ecology', 'Nature Interpretation', 'Public Space Observation'],
       bibtex: `@article{biswas2026zodiac,\n  author = {Biswas, Arkraj},\n  title = {When a Forest Knows Your Zodiac Sign},\n  journal = {CSR Times},\n  year = {2026},\n  month = {aug}\n}`
+    },
+    {
+      id: 'policy-chronicle-nov-2026',
+      year: 'Nov 2026',
+      category: 'writing policy environment',
+      type: 'Magazine Issue · The Policy Chronicle (MIDS)',
+      title: 'The Policy Chronicle — November 2026 (Volume 1, Issue 9)',
+      href: 'https://drive.google.com/file/d/1jjDijdLp6nqzJXpNH4eXdNiVMxvJMN-o/view?usp=drivesdk',
+      summary: 'New issue of the monthly public-policy magazine run by students of public policy at the Madras Institute of Development Studies (MIDS), publishing original analyses and opinions across disciplines.',
+      fieldNote: 'Source context: The Policy Chronicle is student-run at MIDS. This entry records the November 2026 issue rather than an authored article; the publisher’s magazine archive is linked from the Selected Writing row on the homepage.',
+      methods: ['Public Policy', 'Magazine Writing'],
+      bibtex: null
     }
   ];
 

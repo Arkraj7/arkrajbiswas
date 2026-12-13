@@ -92,6 +92,19 @@ const POSTS = [
     page: "projects/nagar-van-assessment.html"
   },
   {
+    id: "policy-chronicle-nov-2026",
+    group: "articles",
+    category: "environment",
+    title: "The Policy Chronicle — November 2026 (Volume 1, Issue 9)",
+    summary: "New issue of the monthly public-policy magazine run by public policy students at the Madras Institute of Development Studies (MIDS), publishing original analyses and opinions across disciplines.",
+    meta: "The Policy Chronicle · November 2026 · Volume 1, Issue 9",
+    year: "2026", location: "", methods: "", status: "Published Issue", kind: "Magazine Issue",
+    overview: "The Policy Chronicle is a monthly magazine run by public policy students at the Madras Institute of Development Studies (MIDS). It publishes original analyses and opinions across disciplines, on the view that the biggest questions in development rarely fit into one box. This entry records the November 2026 issue (Volume 1, Issue 9) and links to the issue at the publisher.",
+    publication: "The Policy Chronicle", date: "November 2026 · Volume 1, Issue 9",
+    url: "https://drive.google.com/file/d/1jjDijdLp6nqzJXpNH4eXdNiVMxvJMN-o/view?usp=drivesdk",
+    note: "Issue announcement, not an authored article. The publisher's magazine archive is linked from the Selected Writing row on the homepage."
+  },
+  {
     id: "nagar-van-maintenance-dte",
     group: "articles",
     category: "environment",
